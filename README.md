@@ -378,4 +378,8 @@ MIT License - 自由使用和修改
 ---
 
 > **💡 设计理念**: "用配置代替代码，用自动化代替重复劳动"  
-> **🎯 项目目标**: 让叙事游戏开发变得简单而高效 
+> **🎯 项目目标**: 让叙事游戏开发变得简单而高效
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
